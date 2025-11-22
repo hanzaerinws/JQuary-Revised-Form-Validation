@@ -1,1 +1,1 @@
-# JQuary-Revised-Form-Validation
+# Simple Calculator
